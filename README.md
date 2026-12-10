@@ -1,5 +1,13 @@
 # A smart speaker powered by Claude Code
 
+## Agent Quickstart
+
+Paste this into Claude Code, Codex or any other coding agent:
+
+```text
+Clone https://github.com/recursivebench/claude-code-smart-speaker and walk me through AGENTS.md and the hardware checklist before running anything.
+```
+
 Companion to the video **[Home Assistant Voice PE + Claude Code: I Built My Own Smart Speaker](https://youtu.be/uiEMxEWnbeg)**.
 
 A [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) (about $59) becomes a
