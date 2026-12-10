@@ -30,7 +30,7 @@ do by voice.
 Paste this into your AI coding agent (Claude Code, Codex, Gemini CLI, Cursor, any of them):
 
 ```
-Clone https://github.com/rdmayo21/claude-code-smart-speaker and follow its AGENTS.md to set up the smart speaker for me.
+Clone https://github.com/recursivebench/claude-code-smart-speaker and follow its AGENTS.md to set up the smart speaker for me.
 ```
 
 It does everything it can and stops only for what needs you: your OpenAI key, your Wi-Fi name and
